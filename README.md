@@ -2,7 +2,7 @@
 
 <img src="https://cdn.rawgit.com/iCHAIT/awesome-osx/master/media/awesome-display.svg" width="400">
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 541,993 | 🐛 103 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 542,550 | 🐛 103 | 📅 2026-09-02
 
 > A curated list of awesome applications, software, tools and shiny things for macOS.
 
@@ -84,16 +84,16 @@
 
 ### Developers
 
-* [GitUp](http://gitup.co/) - A simple but powerful Git macOS app. [![Open-Source Software][OSS Icon]](https://github.com/git-up/GitUp) ⭐ 12,173 | 🐛 369 | 🌐 Objective-C | 📅 2026-10-08 ![Freeware][Freeware Icon]
-* [ImageOptim](https://imageoptim.com/mac) - Makes images take up less disk space and load faster. [![Open-Source Software][OSS Icon]](https://github.com/ImageOptim/ImageOptim) ⭐ 10,048 | 🐛 213 | 🌐 HTML | 📅 2026-07-13 ![Freeware][Freeware Icon]
+* [GitUp](http://gitup.co/) - A simple but powerful Git macOS app. [![Open-Source Software][OSS Icon]](https://github.com/git-up/GitUp) ⭐ 12,175 | 🐛 369 | 🌐 Objective-C | 📅 2026-10-08 ![Freeware][Freeware Icon]
+* [ImageOptim](https://imageoptim.com/mac) - Makes images take up less disk space and load faster. [![Open-Source Software][OSS Icon]](https://github.com/ImageOptim/ImageOptim) ⭐ 10,049 | 🐛 213 | 🌐 HTML | 📅 2026-07-13 ![Freeware][Freeware Icon]
 * [Sequel Pro](http://www.sequelpro.com/) - A MySQL database manager. [![Open-Source Software][OSS Icon]](https://github.com/sequelpro/sequelpro) ⭐ 9,185 | 🐛 530 | 🌐 Objective-C | 📅 2023-02-25 ![Freeware][Freeware Icon]
 * [WWDC](https://github.com/insidegui/WWDC) ⭐ 8,744 | 🐛 23 | 🌐 Swift | 📅 2026-06-17 - The WWDC app. [![Open-Source Software][OSS Icon]](https://github.com/insidegui/WWDC) ⭐ 8,744 | 🐛 23 | 🌐 Swift | 📅 2026-06-17
-* [Xcodes](https://github.com/RobotsAndPencils/XcodesApp) ⭐ 8,660 | 🐛 243 | 🌐 Swift | 📅 2026-11-10 - Install and switch between multiple versions of Xcode. [![Open-Source Software][OSS Icon]](https://github.com/RobotsAndPencils/XcodesApp) ⭐ 8,660 | 🐛 243 | 🌐 Swift | 📅 2026-11-10 ![Freeware][Freeware Icon]
-* [Postgres.app](http://postgresapp.com/) - The easiest way to get started with PostgreSQL. [![Open-Source Software][OSS Icon]](https://github.com/PostgresApp/PostgresApp) ⭐ 7,787 | 🐛 155 | 🌐 Makefile | 📅 2026-11-19 ![Freeware][Freeware Icon]
+* [Xcodes](https://github.com/RobotsAndPencils/XcodesApp) ⭐ 8,659 | 🐛 238 | 🌐 Swift | 📅 2026-11-24 - Install and switch between multiple versions of Xcode. [![Open-Source Software][OSS Icon]](https://github.com/RobotsAndPencils/XcodesApp) ⭐ 8,659 | 🐛 238 | 🌐 Swift | 📅 2026-11-24 ![Freeware][Freeware Icon]
+* [Postgres.app](http://postgresapp.com/) - The easiest way to get started with PostgreSQL. [![Open-Source Software][OSS Icon]](https://github.com/PostgresApp/PostgresApp) ⭐ 7,789 | 🐛 156 | 🌐 Makefile | 📅 2026-11-19 ![Freeware][Freeware Icon]
 * [Sequel Ace](https://github.com/Sequel-Ace/Sequel-Ace) ⭐ 7,565 | 🐛 192 | 🌐 Objective-C | 📅 2026-11-23 - A MySQL & MariaDB database manager. [![Open-Source Software][OSS Icon]](https://github.com/Sequel-Ace/Sequel-Ace) ⭐ 7,565 | 🐛 192 | 🌐 Objective-C | 📅 2026-11-23 ![Freeware][Freeware Icon]
-* [TablePro](https://tablepro.app) - A native database client for MySQL, PostgreSQL, SQLite, MongoDB, Redis, and more. [![Open-Source Software][OSS Icon]](https://github.com/TableProApp/TablePro) ⭐ 6,527 | 🐛 59 | 🌐 Swift | 📅 2026-11-24 ![Freeware][Freeware Icon]
-* [Pusher](https://github.com/noodlewerk/NWPusher) ⭐ 6,290 | 🐛 28 | 🌐 Objective-C | 📅 2021-03-30 - A free tool to do sandbox push notifications. [![Open-Source Software][OSS Icon]](https://github.com/PostgresApp/PostgresApp) ⭐ 7,787 | 🐛 155 | 🌐 Makefile | 📅 2026-11-19 ![Freeware][Freeware Icon]
-* [Knuff](https://github.com/KnuffApp/Knuff) ⭐ 5,209 | 🐛 19 | 🌐 Objective-C | 📅 2022-09-04 - The debug application for Apple Push Notification Service (APNs). [![Open-Source Software][OSS Icon]](https://github.com/KnuffApp/Knuff) ⭐ 5,209 | 🐛 19 | 🌐 Objective-C | 📅 2022-09-04 ![Freeware][Freeware Icon]
+* [TablePro](https://tablepro.app) - A native database client for MySQL, PostgreSQL, SQLite, MongoDB, Redis, and more. [![Open-Source Software][OSS Icon]](https://github.com/TableProApp/TablePro) ⭐ 6,533 | 🐛 65 | 🌐 Swift | 📅 2026-11-25 ![Freeware][Freeware Icon]
+* [Pusher](https://github.com/noodlewerk/NWPusher) ⭐ 6,290 | 🐛 28 | 🌐 Objective-C | 📅 2021-03-30 - A free tool to do sandbox push notifications. [![Open-Source Software][OSS Icon]](https://github.com/PostgresApp/PostgresApp) ⭐ 7,789 | 🐛 156 | 🌐 Makefile | 📅 2026-11-19 ![Freeware][Freeware Icon]
+* [Knuff](https://github.com/KnuffApp/Knuff) ⭐ 5,208 | 🐛 19 | 🌐 Objective-C | 📅 2022-09-04 - The debug application for Apple Push Notification Service (APNs). [![Open-Source Software][OSS Icon]](https://github.com/KnuffApp/Knuff) ⭐ 5,208 | 🐛 19 | 🌐 Objective-C | 📅 2022-09-04 ![Freeware][Freeware Icon]
 * [Cork](https://corkmac.app) - A fast, intuitive Homebrew GUI [![Open-Source Software][OSS Icon]](https://github.com/buresdv/Cork) ⭐ 4,734 | 🐛 53 | 🌐 Swift | 📅 2026-11-23
 * [Gas Mask](https://github.com/2ndalpha/gasmask) ⭐ 3,868 | 🐛 86 | 🌐 Objective-C | 📅 2026-03-01 - A simple hosts file manager which allows editing of host files and switching between them. [![Open-Source Software][OSS Icon]](https://github.com/2ndalpha/gasmask) ⭐ 3,868 | 🐛 86 | 🌐 Objective-C | 📅 2026-03-01 ![Freeware][Freeware Icon]
 * [CocoaRestClient](https://mmattozzi.github.io/cocoa-rest-client) - An app for testing REST endpoints. [![Open-Source Software][OSS Icon]](https://github.com/mmattozzi/cocoa-rest-client) ⭐ 2,364 | 🐛 44 | 🌐 Objective-C | 📅 2024-10-14 ![Freeware][Freeware Icon]
@@ -101,17 +101,17 @@
 * [Touch Bar Simulator](https://github.com/sindresorhus/touch-bar-simulator) ⚠️ Archived - The macOS Touch Bar Simulator as a standalone app. [![Open-Source Software][OSS Icon]](https://github.com/sindresorhus/touch-bar-simulator) ⚠️ Archived ![Freeware][Freeware Icon]
 * [Vagrant Manager](http://vagrantmanager.com) - Manage your vagrant machines in one place with Vagrant Manager for macOS. [![Open-Source Software][OSS Icon]](https://github.com/lanayotech/vagrant-manager/) ⭐ 1,861 | 🐛 20 | 🌐 Objective-C | 📅 2020-05-31 ![Freeware][Freeware Icon]
 * [Hosts](https://github.com/specialunderwear/Hosts.prefpane) ⭐ 1,627 | 🐛 10 | 🌐 Objective-C | 📅 2020-09-25 - Edit hosts file. [![Open-Source Software][OSS Icon]](https://github.com/specialunderwear/Hosts.prefpane) ⭐ 1,627 | 🐛 10 | 🌐 Objective-C | 📅 2020-09-25 ![Freeware][Freeware Icon]
-* [Rockxy](https://rockxy.io/) - A native HTTP debugging proxy to capture, inspect, and modify HTTP/HTTPS, WebSocket, and GraphQL traffic. [![Open-Source Software][OSS Icon]](https://github.com/RockxyApp/Rockxy) ⭐ 1,519 | 🐛 85 | 🌐 Swift | 📅 2026-11-21
+* [Rockxy](https://rockxy.io/) - A native HTTP debugging proxy to capture, inspect, and modify HTTP/HTTPS, WebSocket, and GraphQL traffic. [![Open-Source Software][OSS Icon]](https://github.com/RockxyApp/Rockxy) ⭐ 1,521 | 🐛 85 | 🌐 Swift | 📅 2026-11-21
 * [Unused](https://jeffhodnett.github.io/Unused/) - An app for checking Xcode projects for unused resources. [![Open-Source Software][OSS Icon]](https://github.com/jeffhodnett/Unused) ⭐ 1,368 | 🐛 9 | 🌐 Objective-C | 📅 2018-06-19 ![Freeware][Freeware Icon]
-* [Trailer](https://ptsochantaris.github.io/trailer/) - Configurable menubar Git notifications with accompanying native iOS app. [![Open-Source Software][OSS Icon]](https://github.com/ptsochantaris/trailer) ⭐ 1,216 | 🐛 24 | 🌐 Swift | 📅 2026-09-18
+* [Trailer](https://ptsochantaris.github.io/trailer/) - Configurable menubar Git notifications with accompanying native iOS app. [![Open-Source Software][OSS Icon]](https://github.com/ptsochantaris/trailer) ⭐ 1,217 | 🐛 24 | 🌐 Swift | 📅 2026-09-18
 * [Pasteboard Viewer](https://apps.apple.com/app/id1499215709) - Inspect the system pasteboards. [![Open-Source Software][OSS Icon]](https://github.com/sindresorhus/Pasteboard-Viewer) ⭐ 866 | 🐛 4 | 🌐 Swift | 📅 2026-03-30 ![Freeware][Freeware Icon]
 * [QorumLogs](https://github.com/goktugyil/QorumLogs) ⭐ 772 | 🐛 8 | 🌐 Swift | 📅 2018-04-25 - Swift Logging Utility for Xcode & Google Docs. [![Open-Source Software][OSS Icon]](https://github.com/goktugyil/QorumLogs) ⭐ 772 | 🐛 8 | 🌐 Swift | 📅 2018-04-25 ![Freeware][Freeware Icon]
 * [Pods Updater](https://github.com/kizitonwose/PodsUpdater) ⭐ 523 | 🐛 1 | 🌐 Swift | 📅 2019-03-17 - A macOS app which helps you manage dependency releases in your Podfile. [![Open-Source Software][OSS Icon]](https://github.com/kizitonwose/PodsUpdater) ⭐ 523 | 🐛 1 | 🌐 Swift | 📅 2019-03-17 ![Freeware][Freeware Icon]
 * [ImageAlpha](https://pngmini.com/) - Apply lossy compression on PNG files with or without transparency for more efficient files. [![Open-Source Software][OSS Icon]](https://github.com/pornel/ImageAlpha) ⚠️ Archived ![Freeware][Freeware Icon]
 * [gitbar](https://github.com/Shikkic/gitbar) ⭐ 362 | 🐛 3 | 🌐 JavaScript | 📅 2017-09-15 - Open source github contribution stats on your Menu Bar. [![Open-Source Software][OSS Icon]](https://github.com/Shikkic/gitbar) ⭐ 362 | 🐛 3 | 🌐 JavaScript | 📅 2017-09-15 ![Freeware][Freeware Icon]
-* [SSH Keys Manager](https://github.com/Stmol/ssh-keys-manager-macos-app) ⭐ 261 | 🐛 1 | 🌐 Swift | 📅 2026-07-03 - Native macOS app for managing SSH keys and SSH config entries. [![Open-Source Software][OSS Icon]](https://github.com/Stmol/ssh-keys-manager-macos-app) ⭐ 261 | 🐛 1 | 🌐 Swift | 📅 2026-07-03 ![Freeware][Freeware Icon]
+* [SSH Keys Manager](https://github.com/Stmol/ssh-keys-manager-macos-app) ⭐ 260 | 🐛 1 | 🌐 Swift | 📅 2026-07-03 - Native macOS app for managing SSH keys and SSH config entries. [![Open-Source Software][OSS Icon]](https://github.com/Stmol/ssh-keys-manager-macos-app) ⭐ 260 | 🐛 1 | 🌐 Swift | 📅 2026-07-03 ![Freeware][Freeware Icon]
 * [Iconology](https://github.com/liamrosenfeld/Iconology) ⭐ 149 | 🐛 3 | 🌐 Swift | 📅 2023-01-31 - Edit Icons and then Export to Xcode, Icns, Ico, Favicon, Mac Iconset, or a Custom List of Sizes. [![Open-Source Software][OSS Icon]](https://github.com/liamrosenfeld/Iconology) ⭐ 149 | 🐛 3 | 🌐 Swift | 📅 2023-01-31 ![Freeware][Freeware Icon]
-* [TopOff](https://github.com/ihazgithub/TopOff) ⭐ 104 | 🐛 2 | 🌐 Swift | 📅 2026-11-20 - Menu bar app for Homebrew — full beer mug when packages are fresh, half mug when it's time to refill. [![Open-Source Software][OSS Icon]](https://github.com/ihazgithub/TopOff) ⭐ 104 | 🐛 2 | 🌐 Swift | 📅 2026-11-20 ![Freeware][Freeware Icon]
+* [TopOff](https://github.com/ihazgithub/TopOff) ⭐ 104 | 🐛 2 | 🌐 Swift | 📅 2026-11-25 - Menu bar app for Homebrew — full beer mug when packages are fresh, half mug when it's time to refill. [![Open-Source Software][OSS Icon]](https://github.com/ihazgithub/TopOff) ⭐ 104 | 🐛 2 | 🌐 Swift | 📅 2026-11-25 ![Freeware][Freeware Icon]
 * [Anvil](http://anvilformac.com/) - Serve up static sites and Rack apps with simple URLs and zero configuration. ![Freeware][Freeware Icon]
 * [Base 2](http://menial.co.uk/base/) - A GUI for managing SQLite databases.
 * [Dash](https://kapeli.com/dash) - An API Documentation Browser and Code Snippet Manager.
@@ -142,10 +142,10 @@
 
 ### Editors
 
-* [TextMate](https://macromates.com/) - A graphical text editor. [![Open-Source Software][OSS Icon]](https://github.com/textmate/textmate) ⭐ 14,580 | 🐛 23 | 🌐 Objective-C++ | 📅 2024-05-18
-* [CotEditor](https://coteditor.com) - Lightweight plain-text editor for macOS. [![Open-Source Software][OSS Icon]](https://github.com/coteditor/CotEditor/) ⭐ 8,705 | 🐛 10 | 🌐 Swift | 📅 2026-11-23 ![Freeware][Freeware Icon]
-* [MacVim](https://github.com/macvim-dev/macvim) ⭐ 7,897 | 🐛 214 | 🌐 Vim Script | 📅 2026-11-24 - Vim, the text editor. [![Open-Source Software][OSS Icon]](https://github.com/macvim-dev/macvim) ⭐ 7,897 | 🐛 214 | 🌐 Vim Script | 📅 2026-11-24 ![Freeware][Freeware Icon]
-* [VimR](http://vimr.org) - Vim, refined. [![Open-Source Software][OSS Icon]](https://github.com/qvacua/vimr) ⭐ 7,016 | 🐛 312 | 🌐 Swift | 📅 2026-10-10 ![Freeware][Freeware Icon]
+* [TextMate](https://macromates.com/) - A graphical text editor. [![Open-Source Software][OSS Icon]](https://github.com/textmate/textmate) ⭐ 14,581 | 🐛 23 | 🌐 Objective-C++ | 📅 2024-05-18
+* [CotEditor](https://coteditor.com) - Lightweight plain-text editor for macOS. [![Open-Source Software][OSS Icon]](https://github.com/coteditor/CotEditor/) ⭐ 8,710 | 🐛 10 | 🌐 Swift | 📅 2026-11-23 ![Freeware][Freeware Icon]
+* [MacVim](https://github.com/macvim-dev/macvim) ⭐ 7,898 | 🐛 214 | 🌐 Vim Script | 📅 2026-11-24 - Vim, the text editor. [![Open-Source Software][OSS Icon]](https://github.com/macvim-dev/macvim) ⭐ 7,898 | 🐛 214 | 🌐 Vim Script | 📅 2026-11-24 ![Freeware][Freeware Icon]
+* [VimR](http://vimr.org) - Vim, refined. [![Open-Source Software][OSS Icon]](https://github.com/qvacua/vimr) ⭐ 7,019 | 🐛 312 | 🌐 Swift | 📅 2026-10-10 ![Freeware][Freeware Icon]
 * [Itsypad](https://itsypad.app) - Lightweight scratchpad with syntax highlighting for 185+ languages and clipboard history manager. [![Open-Source Software][OSS Icon]](https://github.com/nickustinov/itsypad-macos) ⭐ 450 | 🐛 22 | 🌐 Swift | 📅 2026-08-15 ![Freeware][Freeware Icon]
 * [Emacs](https://www.emacswiki.org/emacs/EmacsForMacOS) - Port of Emacs to work as an macOS app. [![Open-Source Software][OSS Icon]](https://emacsformacosx.com/download/emacs-sources/) ![Freeware][Freeware Icon]
 * [Nova](https://nova.app/) - The beautiful, fast, flexible, native Mac code editor from Panic.
@@ -159,7 +159,7 @@
 
 ### Finder
 
-* [Quicklook-Plugins](https://github.com/sindresorhus/quick-look-plugins) ⭐ 18,819 | 🐛 5 | 📅 2026-07-25 - List of extra quicklook plugins to enable previewing more filetypes in the Finder.
+* [Quicklook-Plugins](https://github.com/sindresorhus/quick-look-plugins) ⭐ 18,817 | 🐛 5 | 📅 2026-07-25 - List of extra quicklook plugins to enable previewing more filetypes in the Finder.
 * [ForkLift](https://itunes.apple.com/us/app/forklift-file-manager-ftp/id412448059) - File Manager and FTP/SFTP/WebDAV/Amazon S3 client.
 * [Path Finder](http://www.cocoatech.com/pathfinder/) - A powerful dual-pane browser alternative to Finder.
 * [Pathly](https://pathly.sophinauta.com/) - Copy any file or folder path from Finder: full, directory, URL, or Git-relative.
@@ -168,8 +168,8 @@
 
 ### Games
 
-* [OpenEmu](http://openemu.org/) - Multiple Video Game System. [![Open-Source Software][OSS Icon]](https://github.com/OpenEmu/OpenEmu) ⭐ 17,881 | 🐛 434 | 🌐 Swift | 📅 2025-10-22 ![Freeware][Freeware Icon]
-* [Dolphin](https://dolphin-emu.org) - A powerful, Open Source emulator for Nintendo GameCube and Wii games. [![Open-Source Software][OSS Icon]](https://github.com/dolphin-emu/dolphin) ⭐ 15,883 | 🐛 493 | 🌐 C++ | 📅 2026-11-24 ![Freeware][Freeware Icon]
+* [OpenEmu](http://openemu.org/) - Multiple Video Game System. [![Open-Source Software][OSS Icon]](https://github.com/OpenEmu/OpenEmu) ⭐ 17,883 | 🐛 434 | 🌐 Swift | 📅 2025-10-22 ![Freeware][Freeware Icon]
+* [Dolphin](https://dolphin-emu.org) - A powerful, Open Source emulator for Nintendo GameCube and Wii games. [![Open-Source Software][OSS Icon]](https://github.com/dolphin-emu/dolphin) ⭐ 15,892 | 🐛 493 | 🌐 C++ | 📅 2026-11-24 ![Freeware][Freeware Icon]
 * [Screentendo](http://aaronrandall.com/blog/screentendo/) - Turn your screen into a playable level of Mario. [![Open-Source Software][OSS Icon]](https://github.com/AaronRandall/Screentendo) ⭐ 1,098 | 🐛 1 | 🌐 Objective-C | 📅 2015-05-26 ![Freeware][Freeware Icon]
 * [Boxer](http://boxerapp.com/) - The DOS game emulator that’s fit for your Mac. [![Open-Source Software][OSS Icon]](https://github.com/alunbestor/Boxer) ⭐ 793 | 🐛 54 | 🌐 Objective-C | 📅 2021-10-24 ![Freeware][Freeware Icon]
 * [Stockfish](http://stockfishchess.org/mac/) - Beautiful, powerful chess application. [![Open-Source Software][OSS Icon]](https://github.com/daylen/stockfish-mac) ⭐ 547 | 🐛 50 | 🌐 C++ | 📅 2026-09-30 ![Freeware][Freeware Icon]
@@ -193,7 +193,7 @@
 
 ### News Readers
 
-* [NetNewsWire](https://ranchero.com/netnewswire/) - A classic RSS reader reacquired by its original author and rewritten for modern macOS. [![Open-Source Software][OSS Icon]](https://github.com/brentsimmons/NetNewsWire) ⭐ 10,563 | 🐛 620 | 🌐 Swift | 📅 2026-11-23 ![Freeware][Freeware Icon]
+* [NetNewsWire](https://ranchero.com/netnewswire/) - A classic RSS reader reacquired by its original author and rewritten for modern macOS. [![Open-Source Software][OSS Icon]](https://github.com/brentsimmons/NetNewsWire) ⭐ 10,572 | 🐛 619 | 🌐 Swift | 📅 2026-11-25 ![Freeware][Freeware Icon]
 * [Vienna](http://viennarss.github.io/) - RSS/Atom newsreader. [![Open-Source Software][OSS Icon]](https://github.com/ViennaRSS/vienna-rss) ⭐ 1,982 | 🐛 54 | 🌐 Objective-C | 📅 2026-11-15 ![Freeware][Freeware Icon]
 * [hacker-menu](https://hackermenu.io/) - Hacker News Delivered to Desktop. [![Open-Source Software][OSS Icon]](https://github.com/jingweno/hacker-menu) ⭐ 1,000 | 🐛 10 | 🌐 JavaScript | 📅 2018-10-10 ![Freeware][Freeware Icon]
 * [ReadKit](http://readkitapp.com/) - Have all your Instapaper, Pocket, etc. feeds in one place even when you're offline.
@@ -201,18 +201,18 @@
 
 ### Productivity
 
-* [NoteGen](https://notegen.top/) - Local-first Markdown notes app with capture, editing, file management, canvas, and optional sync. [![Open-Source Software][OSS Icon]](https://github.com/codexu/note-gen) ⭐ 13,047 | 🐛 94 | 🌐 TypeScript | 📅 2026-11-23
-* [MeetingBar](https://meetingbar.onrender.com) - Your meetings in MacOS status bar [![Open-Source Software][OSS Icon]](https://github.com/leits/MeetingBar) ⭐ 5,411 | 🐛 144 | 🌐 Swift | 📅 2026-11-23 ![Freeware][Freeware Icon]
-* [SelfControl](https://selfcontrolapp.com/) - Block access to distracting websites. [![Open-Source Software][OSS Icon]](https://github.com/SelfControlApp/selfcontrol/) ⭐ 4,427 | 🐛 310 | 🌐 Objective-C | 📅 2026-06-26 ![Freeware][Freeware Icon]
-* [ItsyCal](https://www.mowglii.com/itsycal/) - A tiny menubar calendar to display your Mac Calendar app events. [![Open-Source Software][OSS Icon]](https://github.com/sfsam/Itsycal) ⭐ 4,061 | 🐛 71 | 🌐 Objective-C | 📅 2026-11-13 ![Freeware][Freeware Icon]
+* [NoteGen](https://notegen.top/) - Local-first Markdown notes app with capture, editing, file management, canvas, and optional sync. [![Open-Source Software][OSS Icon]](https://github.com/codexu/note-gen) ⭐ 13,049 | 🐛 95 | 🌐 TypeScript | 📅 2026-11-23
+* [MeetingBar](https://meetingbar.onrender.com) - Your meetings in MacOS status bar [![Open-Source Software][OSS Icon]](https://github.com/leits/MeetingBar) ⭐ 5,411 | 🐛 145 | 🌐 Swift | 📅 2026-11-23 ![Freeware][Freeware Icon]
+* [SelfControl](https://selfcontrolapp.com/) - Block access to distracting websites. [![Open-Source Software][OSS Icon]](https://github.com/SelfControlApp/selfcontrol/) ⭐ 4,429 | 🐛 310 | 🌐 Objective-C | 📅 2026-06-26 ![Freeware][Freeware Icon]
+* [ItsyCal](https://www.mowglii.com/itsycal/) - A tiny menubar calendar to display your Mac Calendar app events. [![Open-Source Software][OSS Icon]](https://github.com/sfsam/Itsycal) ⭐ 4,062 | 🐛 71 | 🌐 Objective-C | 📅 2026-11-13 ![Freeware][Freeware Icon]
 * [Karabiner](https://pqrs.org/osx/karabiner/) - A powerful keyboard customizer. [![Open-Source Software][OSS Icon]](https://github.com/tekezo/Karabiner) ⚠️ Archived ![Freeware][Freeware Icon]
 * [Quicksilver](https://qsapp.com/) - Control your Mac quickly and elegantly. [![Open-Source Software][OSS Icon]](https://github.com/quicksilver/Quicksilver) ⭐ 2,944 | 🐛 85 | 🌐 Objective-C | 📅 2026-10-30 ![Freeware][Freeware Icon]
 * [Telephone](http://www.64characters.com/telephone/) - A SIP softphone. Make phone calls over the Internet or your company’s network. [![Open-Source Software][OSS Icon]](https://github.com/eofster/Telephone) ⭐ 1,181 | 🐛 133 | 🌐 Swift | 📅 2026-10-13 ![Freeware][Freeware Icon]
 * [ClipMenu](http://www.clipmenu.com/) - ClipBoard History Manager. [![Open-Source Software][OSS Icon]](https://github.com/naotaka/ClipMenu) ⭐ 936 | 🐛 37 | 🌐 Objective-C | 📅 2020-08-02 ![Freeware][Freeware Icon]
-* [PDF Archiver](https://github.com/JulianKahnert/PDF-Archiver) ⭐ 345 | 🐛 6 | 🌐 Swift | 📅 2026-11-11 - A nice tool for tagging and archiving tasks. [![Open-Source Software][OSS Icon]](https://github.com/JulianKahnert/PDF-Archiver) ⭐ 345 | 🐛 6 | 🌐 Swift | 📅 2026-11-11
-* [Keyty](https://keyty.app) - Keystroke and mouse-click visualizer for demos, screen recordings, presentations, and livestreams. [![Open-Source Software][OSS Icon]](https://github.com/keytyapp/Keyty) ⭐ 273 | 🐛 5 | 🌐 Swift | 📅 2026-10-21 ![Freeware][Freeware Icon]
+* [PDF Archiver](https://github.com/JulianKahnert/PDF-Archiver) ⭐ 345 | 🐛 6 | 🌐 Swift | 📅 2026-11-24 - A nice tool for tagging and archiving tasks. [![Open-Source Software][OSS Icon]](https://github.com/JulianKahnert/PDF-Archiver) ⭐ 345 | 🐛 6 | 🌐 Swift | 📅 2026-11-24
+* [Keyty](https://keyty.app) - Keystroke and mouse-click visualizer for demos, screen recordings, presentations, and livestreams. [![Open-Source Software][OSS Icon]](https://github.com/keytyapp/Keyty) ⭐ 273 | 🐛 4 | 🌐 Swift | 📅 2026-11-25 ![Freeware][Freeware Icon]
 * [Clipbara](https://github.com/mobrava/Clipbara) ⭐ 266 | 🐛 22 | 🌐 Swift | 📅 2026-11-14 - Free Paste-like clipboard manager with pinboards, Quick Look previews, and one-click copying. [![Open-Source Software][OSS Icon]](https://github.com/mobrava/Clipbara) ⭐ 266 | 🐛 22 | 🌐 Swift | 📅 2026-11-14 ![Freeware][Freeware Icon]
-* [ScreenTranslate](https://screentranslate.filient.ai/) - Capture any area or select text to translate instantly, fully on-device. [![Open-Source Software][OSS Icon]](https://github.com/hcmhcs/screenTranslate) ⭐ 90 | 🐛 3 | 🌐 Swift | 📅 2026-11-23 ![Freeware][Freeware Icon]
+* [ScreenTranslate](https://screentranslate.filient.ai/) - Capture any area or select text to translate instantly, fully on-device. [![Open-Source Software][OSS Icon]](https://github.com/hcmhcs/screenTranslate) ⭐ 91 | 🐛 3 | 🌐 Swift | 📅 2026-11-24 ![Freeware][Freeware Icon]
 * [Alfred](https://www.alfredapp.com/) - Boosts your efficiency and productivity.
 * [BetterTouchTool](https://folivora.ai) - Configure gestures for mouse and actions for keyboard shortcuts.
 * [CloudClip](http://www.thinkbitz.com/cloudclip/) - Sync your clipboard between your Mac and your iOS devices. ![Freeware][Freeware Icon]
@@ -245,7 +245,7 @@
 
 ### Sharing Files
 
-* [Transmission](https://www.transmissionbt.com/) - Simple, lightweight, multi-platform torrent client. [![Open-Source Software][OSS Icon]](https://github.com/transmission/transmission) ⭐ 15,465 | 🐛 920 | 🌐 C++ | 📅 2026-11-15 ![Freeware][Freeware Icon]
+* [Transmission](https://www.transmissionbt.com/) - Simple, lightweight, multi-platform torrent client. [![Open-Source Software][OSS Icon]](https://github.com/transmission/transmission) ⭐ 15,469 | 🐛 920 | 🌐 C++ | 📅 2026-11-24 ![Freeware][Freeware Icon]
 * [mac2imgur](https://github.com/mileswd/mac2imgur) ⭐ 951 | 🐛 24 | 🌐 Swift | 📅 2019-02-16 - Upload images and screenshots to Imgur. [![Open-Source Software][OSS Icon]](https://github.com/mileswd/mac2imgur) ⭐ 951 | 🐛 24 | 🌐 Swift | 📅 2019-02-16 ![Freeware][Freeware Icon]
 * [CloudApp](https://www.getcloudapp.com/) - Capture and share files and screenshots instantly.
 * [Jumpshare](https://itunes.apple.com/us/app/jumpshare/id889922906) - Real-time file sharing app with support for instantly sharing code / Markdown, annotating screenshots, screen recording, and voice recording. ![Freeware][Freeware Icon]
@@ -253,43 +253,43 @@
 
 ### Terminal
 
-* [iTerm 2](https://www.iterm2.com/) - A terminal emulator. [![Open-Source Software][OSS Icon]](https://github.com/gnachman/iTerm2) ⭐ 18,322 | 🐛 71 | 🌐 Swift | 📅 2026-11-24 ![Freeware][Freeware Icon]
+* [iTerm 2](https://www.iterm2.com/) - A terminal emulator. [![Open-Source Software][OSS Icon]](https://github.com/gnachman/iTerm2) ⭐ 18,322 | 🐛 68 | 🌐 Swift | 📅 2026-11-25 ![Freeware][Freeware Icon]
 
 ### Utilities
 
-* [MonitorControl](https://github.com/MonitorControl/MonitorControl) ⭐ 34,816 | 🐛 39 | 🌐 Swift | 📅 2026-10-14 - Control your display's brightness and volume on your Mac as if it was a native Apple Display. Use Apple Keyboard keys or custom shortcuts. Shows the native macOS OSDs. [![Open-Source Software][OSS Icon]](https://github.com/MonitorControl/MonitorControl) ⭐ 34,816 | 🐛 39 | 🌐 Swift | 📅 2026-10-14
+* [MonitorControl](https://github.com/MonitorControl/MonitorControl) ⭐ 34,826 | 🐛 39 | 🌐 Swift | 📅 2026-10-14 - Control your display's brightness and volume on your Mac as if it was a native Apple Display. Use Apple Keyboard keys or custom shortcuts. Shows the native macOS OSDs. [![Open-Source Software][OSS Icon]](https://github.com/MonitorControl/MonitorControl) ⭐ 34,826 | 🐛 39 | 🌐 Swift | 📅 2026-10-14
 * [BitBar](https://github.com/matryer/bitbar) ⭐ 18,084 | 🐛 188 | 🌐 Go | 📅 2024-09-10 - Display output of any script to the menu bar. [![Open-Source Software][OSS Icon]](https://github.com/matryer/bitbar) ⭐ 18,084 | 🐛 188 | 🌐 Go | 📅 2024-09-10 ![Freeware][Freeware Icon]
-* [Mackup](https://github.com/lra/mackup) ⭐ 15,360 | 🐛 291 | 🌐 Python | 📅 2026-11-17 - Keep your application settings in sync. [![Open-Source Software][OSS Icon]](https://github.com/lra/mackup) ⭐ 15,360 | 🐛 291 | 🌐 Python | 📅 2026-11-17 ![Freeware][Freeware Icon]
-* [Boring Notch](https://github.com/TheBoredTeam/boring.notch) ⭐ 11,456 | 🐛 443 | 🌐 Swift | 📅 2026-11-24 - Turns your MacBook notch into a dynamic hub with media controls, calendar integration, and more. [![Open-Source Software][OSS Icon]](https://github.com/TheBoredTeam/boring.notch) ⭐ 11,456 | 🐛 443 | 🌐 Swift | 📅 2026-11-24 ![Freeware][Freeware Icon]
+* [Mackup](https://github.com/lra/mackup) ⭐ 15,361 | 🐛 291 | 🌐 Python | 📅 2026-11-17 - Keep your application settings in sync. [![Open-Source Software][OSS Icon]](https://github.com/lra/mackup) ⭐ 15,361 | 🐛 291 | 🌐 Python | 📅 2026-11-17 ![Freeware][Freeware Icon]
+* [Boring Notch](https://github.com/TheBoredTeam/boring.notch) ⭐ 11,459 | 🐛 446 | 🌐 Swift | 📅 2026-11-25 - Turns your MacBook notch into a dynamic hub with media controls, calendar integration, and more. [![Open-Source Software][OSS Icon]](https://github.com/TheBoredTeam/boring.notch) ⭐ 11,459 | 🐛 446 | 🌐 Swift | 📅 2026-11-25 ![Freeware][Freeware Icon]
 * [MacDown](http://macdown.uranusjr.com/) - Markdown editor. [![Open-Source Software][OSS Icon]](https://github.com/MacDownApp/macdown) ⭐ 9,847 | 🐛 579 | 🌐 Rich Text Format | 📅 2023-07-10 ![Freeware][Freeware Icon]
-* [Dozer](https://github.com/Mortennn/Dozer) ⭐ 8,717 | 🐛 102 | 🌐 Swift | 📅 2023-11-30 - Hide MacOS menubar items. [![Open-Source Software][OSS Icon]](https://github.com/Mortennn/Dozer) ⭐ 8,717 | 🐛 102 | 🌐 Swift | 📅 2023-11-30 ![Freeware][Freeware Icon]
-* [PureMac](https://github.com/momenbasel/PureMac) ⭐ 7,939 | 🐛 3 | 🌐 Swift | 📅 2026-11-24 - Free and open-source macOS cleaner that removes system caches, Xcode junk, Homebrew cache, and more with no telemetry or network calls. [![Open-Source Software][OSS Icon]](https://github.com/momenbasel/PureMac) ⭐ 7,939 | 🐛 3 | 🌐 Swift | 📅 2026-11-24 ![Freeware][Freeware Icon]
-* [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) ⭐ 7,058 | 🐛 36 | 🌐 Objective-C | 📅 2026-08-15 - Menu bar utility that prevents Mac from going to sleep. [![Open-Source Software][OSS Icon]](https://github.com/newmarcel/KeepingYouAwake) ⭐ 7,058 | 🐛 36 | 🌐 Objective-C | 📅 2026-08-15 ![Freeware][Freeware Icon]
-* [MacPass](https://macpass.github.io/) - Password Manager. [![Open-Source Software][OSS Icon]](https://github.com/MacPass/MacPass) ⭐ 6,902 | 🐛 298 | 🌐 Objective-C | 📅 2026-10-29 ![Freeware][Freeware Icon]
+* [Dozer](https://github.com/Mortennn/Dozer) ⭐ 8,716 | 🐛 102 | 🌐 Swift | 📅 2023-11-30 - Hide MacOS menubar items. [![Open-Source Software][OSS Icon]](https://github.com/Mortennn/Dozer) ⭐ 8,716 | 🐛 102 | 🌐 Swift | 📅 2023-11-30 ![Freeware][Freeware Icon]
+* [PureMac](https://github.com/momenbasel/PureMac) ⭐ 7,956 | 🐛 3 | 🌐 Swift | 📅 2026-11-25 - Free and open-source macOS cleaner that removes system caches, Xcode junk, Homebrew cache, and more with no telemetry or network calls. [![Open-Source Software][OSS Icon]](https://github.com/momenbasel/PureMac) ⭐ 7,956 | 🐛 3 | 🌐 Swift | 📅 2026-11-25 ![Freeware][Freeware Icon]
+* [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) ⭐ 7,059 | 🐛 36 | 🌐 Objective-C | 📅 2026-08-15 - Menu bar utility that prevents Mac from going to sleep. [![Open-Source Software][OSS Icon]](https://github.com/newmarcel/KeepingYouAwake) ⭐ 7,059 | 🐛 36 | 🌐 Objective-C | 📅 2026-08-15 ![Freeware][Freeware Icon]
+* [MacPass](https://macpass.github.io/) - Password Manager. [![Open-Source Software][OSS Icon]](https://github.com/MacPass/MacPass) ⭐ 6,904 | 🐛 298 | 🌐 Objective-C | 📅 2026-10-29 ![Freeware][Freeware Icon]
 * [AnyBar](https://github.com/tonsky/AnyBar) ⭐ 6,038 | 🐛 16 | 🌐 Objective-C | 📅 2026-03-21 - A menubar status indicator. [![Open-Source Software][OSS Icon]](https://github.com/tonsky/AnyBar) ⭐ 6,038 | 🐛 16 | 🌐 Objective-C | 📅 2026-03-21 ![Freeware][Freeware Icon]
-* [ShiftIt](https://github.com/fikovnik/ShiftIt) ⭐ 5,538 | 🐛 164 | 🌐 Objective-C | 📅 2023-11-20 - Managing windows size and position. [![Open-Source Software][OSS Icon]](https://github.com/fikovnik/ShiftIt) ⭐ 5,538 | 🐛 164 | 🌐 Objective-C | 📅 2023-11-20 ![Freeware][Freeware Icon]
-* [Finicky](https://johnste.github.io/finicky/) - App that allows you to set rules that decide which browser is opened for every link. [![Open-Source Software][OSS Icon]](https://github.com/johnste/finicky) ⭐ 5,306 | 🐛 57 | 🌐 TypeScript | 📅 2026-11-23 ![Freeware][Freeware Icon]
-* [Übersicht](http://tracesof.net/uebersicht/) - Run system commands and display their output on your desktop as widgets. [![Open-Source Software][OSS Icon]](https://github.com/felixhageloh/uebersicht) ⭐ 5,028 | 🐛 173 | 🌐 Objective-C | 📅 2025-06-28 ![Freeware][Freeware Icon]
+* [ShiftIt](https://github.com/fikovnik/ShiftIt) ⭐ 5,537 | 🐛 164 | 🌐 Objective-C | 📅 2023-11-20 - Managing windows size and position. [![Open-Source Software][OSS Icon]](https://github.com/fikovnik/ShiftIt) ⭐ 5,537 | 🐛 164 | 🌐 Objective-C | 📅 2023-11-20 ![Freeware][Freeware Icon]
+* [Finicky](https://johnste.github.io/finicky/) - App that allows you to set rules that decide which browser is opened for every link. [![Open-Source Software][OSS Icon]](https://github.com/johnste/finicky) ⭐ 5,307 | 🐛 57 | 🌐 TypeScript | 📅 2026-11-23 ![Freeware][Freeware Icon]
+* [Übersicht](http://tracesof.net/uebersicht/) - Run system commands and display their output on your desktop as widgets. [![Open-Source Software][OSS Icon]](https://github.com/felixhageloh/uebersicht) ⭐ 5,030 | 🐛 173 | 🌐 Objective-C | 📅 2025-06-28 ![Freeware][Freeware Icon]
 * [RDM](https://github.com/avibrazil/RDM) ⚠️ Archived - Easily set Mac Retina display to higher unsupported resolutions. [![Open-Source Software][OSS Icon]](https://github.com/avibrazil/RDM) ⚠️ Archived
-* [Wineskin](https://github.com/Gcenx/WineskinServer) ⭐ 4,117 | 🐛 60 | 📅 2026-11-19 - Run Windows applications and games on your Mac. [![Open-Source Software][OSS Icon]](https://github.com/Gcenx/WineskinServer) ⭐ 4,117 | 🐛 60 | 📅 2026-11-19 ![Freeware][Freeware Icon]
+* [Wineskin](https://github.com/Gcenx/WineskinServer) ⭐ 4,121 | 🐛 60 | 📅 2026-11-19 - Run Windows applications and games on your Mac. [![Open-Source Software][OSS Icon]](https://github.com/Gcenx/WineskinServer) ⭐ 4,121 | 🐛 60 | 📅 2026-11-19 ![Freeware][Freeware Icon]
 * [Helium](https://github.com/JadenGeller/Helium) ⚠️ Archived - A floating browser window that allows you to watch media while you work. [![Open-Source Software][OSS Icon]](https://github.com/JadenGeller/Helium) ⚠️ Archived ![Freeware][Freeware Icon]
-* [MenuMeters](http://member.ipmu.jp/yuji.tachikawa/MenuMetersElCapitan/) - A set of CPU, memory, disk, and network monitoring tools for macOS. [![Open-Source Software][OSS Icon]](https://github.com/yujitach/MenuMeters) ⭐ 3,091 | 🐛 110 | 🌐 Objective-C | 📅 2026-10-28
-* [BeardedSpice](https://github.com/beardedspice/beardedspice) ⭐ 2,838 | 🐛 399 | 🌐 Objective-C | 📅 2021-05-12 - Control web based media players with the media keys found on Mac keyboards. [![Open-Source Software][OSS Icon]](https://github.com/beardedspice/beardedspice) ⭐ 2,838 | 🐛 399 | 🌐 Objective-C | 📅 2021-05-12 ![Freeware][Freeware Icon]
-* [Equinox](https://equinoxmac.com) - Create macOS dynamic wallpapers. [![Open-Source Software][OSS Icon]](https://github.com/rlxone/Equinox) ⭐ 2,170 | 🐛 19 | 🌐 Swift | 📅 2026-09-25 ![Freeware][Freeware Icon]
-* [Notational Velocity](http://notational.net/) - Store, retrieve and sync notes within a minimal GUI. [![Open-Source Software][OSS Icon]](https://github.com/scrod/nv/) ⭐ 2,130 | 🐛 128 | 🌐 Swift | 📅 2026-10-17 ![Freeware][Freeware Icon]
+* [MenuMeters](http://member.ipmu.jp/yuji.tachikawa/MenuMetersElCapitan/) - A set of CPU, memory, disk, and network monitoring tools for macOS. [![Open-Source Software][OSS Icon]](https://github.com/yujitach/MenuMeters) ⭐ 3,092 | 🐛 110 | 🌐 Objective-C | 📅 2026-10-28
+* [BeardedSpice](https://github.com/beardedspice/beardedspice) ⭐ 2,839 | 🐛 399 | 🌐 Objective-C | 📅 2021-05-12 - Control web based media players with the media keys found on Mac keyboards. [![Open-Source Software][OSS Icon]](https://github.com/beardedspice/beardedspice) ⭐ 2,839 | 🐛 399 | 🌐 Objective-C | 📅 2021-05-12 ![Freeware][Freeware Icon]
+* [Equinox](https://equinoxmac.com) - Create macOS dynamic wallpapers. [![Open-Source Software][OSS Icon]](https://github.com/rlxone/Equinox) ⭐ 2,171 | 🐛 19 | 🌐 Swift | 📅 2026-09-25 ![Freeware][Freeware Icon]
+* [Notational Velocity](http://notational.net/) - Store, retrieve and sync notes within a minimal GUI. [![Open-Source Software][OSS Icon]](https://github.com/scrod/nv/) ⭐ 2,131 | 🐛 128 | 🌐 Swift | 📅 2026-10-17 ![Freeware][Freeware Icon]
 * [ControlPlane](http://www.controlplaneapp.com/) - Automate running tasks based on where you are or what you do. [![Open-Source Software][OSS Icon]](https://github.com/dustinrue/ControlPlane) ⭐ 1,826 | 🐛 54 | 🌐 Swift | 📅 2026-07-25 ![Freeware][Freeware Icon]
 * [gfxCardStatus](https://gfx.io/) - Menu bar app to monitor and switch between integrated and discrete GPUs on MacBook Pro. [![Open-Source Software][OSS Icon]](https://github.com/codykrieger/gfxCardStatus) ⭐ 1,715 | 🐛 29 | 🌐 Objective-C | 📅 2021-07-10 ![Freeware][Freeware Icon]
-* [MacPacker](https://macpacker.app) - Preview and extract archives. Native 7-Zip alternative. [![Open-Source Software][OSS Icon]](https://github.com/sarensw/MacPacker) ⭐ 1,570 | 🐛 87 | 🌐 Swift | 📅 2026-11-24 ![Freeware][Freeware Icon]
+* [MacPacker](https://macpacker.app) - Preview and extract archives. Native 7-Zip alternative. [![Open-Source Software][OSS Icon]](https://github.com/sarensw/MacPacker) ⭐ 1,579 | 🐛 88 | 🌐 Swift | 📅 2026-11-25 ![Freeware][Freeware Icon]
 * [Kawa](https://github.com/noraesae/kawa) ⭐ 1,538 | 🐛 7 | 🌐 Swift | 📅 2022-08-20 - A better input source switcher with shortcuts. [![Open-Source Software][OSS Icon]](https://github.com/noraesae/kawa) ⭐ 1,538 | 🐛 7 | 🌐 Swift | 📅 2022-08-20 ![Freeware][Freeware Icon]
 * [Strongbox](https://strongboxsafe.com/) - Secure Password Management for iOS and MacOS. Open Source. Compatible with KeePass and Password Safe. [![Open-Source Software][OSS Icon]](https://github.com/strongbox-password-safe/Strongbox) ⭐ 1,479 | 🐛 233 | 🌐 Objective-C | 📅 2026-07-17
-* [Gray](https://github.com/zenangst/Gray) ⭐ 1,448 | 🐛 21 | 🌐 Swift | 📅 2022-07-22 - Pick between the light appearance and the dark appearance on a per-app basis with the click of a button. [![Open-Source Software][OSS Icon]](https://github.com/zenangst/Gray) ⭐ 1,448 | 🐛 21 | 🌐 Swift | 📅 2022-07-22 ![Freeware][Freeware Icon]
+* [Gray](https://github.com/zenangst/Gray) ⭐ 1,449 | 🐛 21 | 🌐 Swift | 📅 2022-07-22 - Pick between the light appearance and the dark appearance on a per-app basis with the click of a button. [![Open-Source Software][OSS Icon]](https://github.com/zenangst/Gray) ⭐ 1,449 | 🐛 21 | 🌐 Swift | 📅 2022-07-22 ![Freeware][Freeware Icon]
 * [Fanny](http://fannywidget.com/) - Notification Center widget and menu bar application to monitor your Mac's fans and CPU temperature. [![Open-Source Software][OSS Icon]](https://github.com/DanielStormApps/Fanny) ⭐ 1,390 | 🐛 38 | 🌐 Swift | 📅 2020-05-02 ![Freeware][Freeware Icon]
 * [DisableMonitor](https://github.com/Eun/DisableMonitor) ⚠️ Archived - Easily disable or enable a monitor on your Mac. [![Open-Source Software][OSS Icon]](https://github.com/Eun/DisableMonitor) ⚠️ Archived ![Freeware][Freeware Icon]
 * [SlowQuitApps](https://github.com/dteoh/SlowQuitApps) ⭐ 1,229 | 🐛 24 | 🌐 Objective-C | 📅 2020-12-28 - Prevent accidental Cmd-Q. [![Open-Source Software][OSS Icon]](https://github.com/dteoh/SlowQuitApps) ⭐ 1,229 | 🐛 24 | 🌐 Objective-C | 📅 2020-12-28 ![Freeware][Freeware Icon]
-* [Itsyhome](https://itsyhome.app) - Control HomeKit and Home Assistant smart home devices from the menu bar. [![Open-Source Software][OSS Icon]](https://github.com/nickustinov/itsyhome-macos) ⭐ 1,018 | 🐛 21 | 🌐 Swift | 📅 2026-11-18 ![Freeware][Freeware Icon]
+* [Itsyhome](https://itsyhome.app) - Control HomeKit and Home Assistant smart home devices from the menu bar. [![Open-Source Software][OSS Icon]](https://github.com/nickustinov/itsyhome-macos) ⭐ 1,019 | 🐛 21 | 🌐 Swift | 📅 2026-11-18 ![Freeware][Freeware Icon]
 * [Noti](https://noti.center/) - Receive Android notifications on your mac (with PushBullet). [![Open-Source Software][OSS Icon]](https://github.com/jariz/Noti/) ⚠️ Archived ![Freeware][Freeware Icon]
-* [Harbor](https://github.com/thsnkhn/harbor) ⭐ 724 | 🐛 35 | 🌐 Swift | 📅 2026-11-20 - Download manager for direct downloads, magnet links, and `.torrent` files. [![Open-Source Software][OSS Icon]](https://github.com/thsnkhn/harbor) ⭐ 724 | 🐛 35 | 🌐 Swift | 📅 2026-11-20 ![Freeware][Freeware Icon]
-* [Itsytv](https://itsytv.app) - Control your Apple TV from the menu bar with remote, now playing widget, and app launcher. [![Open-Source Software][OSS Icon]](https://github.com/nickustinov/itsytv-macos) ⭐ 669 | 🐛 6 | 🌐 Swift | 📅 2026-11-22 ![Freeware][Freeware Icon]
+* [Harbor](https://github.com/thsnkhn/harbor) ⭐ 724 | 🐛 36 | 🌐 Swift | 📅 2026-11-20 - Download manager for direct downloads, magnet links, and `.torrent` files. [![Open-Source Software][OSS Icon]](https://github.com/thsnkhn/harbor) ⭐ 724 | 🐛 36 | 🌐 Swift | 📅 2026-11-20 ![Freeware][Freeware Icon]
+* [Itsytv](https://itsytv.app) - Control your Apple TV from the menu bar with remote, now playing widget, and app launcher. [![Open-Source Software][OSS Icon]](https://github.com/nickustinov/itsytv-macos) ⭐ 668 | 🐛 6 | 🌐 Swift | 📅 2026-11-22 ![Freeware][Freeware Icon]
 * [Loading](http://bonzaiapps.com) - See when apps are using your network in your Mac menubar. [![Open-Source Software][OSS Icon]](https://github.com/BonzaiThePenguin/Loading/) ⭐ 616 | 🐛 8 | 🌐 Objective-C | 📅 2020-11-17 ![Freeware][Freeware Icon]
 * [APNGb](https://github.com/mancunianetz/APNGb) ⭐ 336 | 🐛 6 | 🌐 Swift | 📅 2019-11-15 - .apng image assembler/disassembler app. [![Open-Source Software][OSS Icon]](https://github.com/mancunianetz/APNGb) ⭐ 336 | 🐛 6 | 🌐 Swift | 📅 2019-11-15 ![Freeware][Freeware Icon]
 * [Irvue](http://irvue.tumblr.com) - Thousands of stunning photos and wallpapers from Unsplash on your Mac. [![Open-Source Software][OSS Icon]](https://github.com/leonspok/Irvue-Screensaver) ⚠️ Archived ![Freeware][Freeware Icon]
@@ -297,7 +297,7 @@
 * [Artify](https://github.com/NghiaTranUIT/artify-macos) ⭐ 182 | 🐛 8 | 🌐 Swift | 📅 2019-03-02 - A macOS X application for bringing dedicatedly 18th century Arts to everyone. [![Open-Source Software][OSS Icon]](https://github.com/NghiaTranUIT/artify-macos) ⭐ 182 | 🐛 8 | 🌐 Swift | 📅 2019-03-02 ![Freeware][Freeware Icon]
 * [Sleepless](https://github.com/Aboudjem/Sleepless) ⭐ 136 | 🐛 14 | 🌐 Swift | 📅 2026-06-03 - Menu bar utility that keeps your MacBook awake with the lid closed on battery, with a battery-floor auto-off. [![Open-Source Software][OSS Icon]](https://github.com/Aboudjem/Sleepless) ⭐ 136 | 🐛 14 | 🌐 Swift | 📅 2026-06-03 ![Freeware][Freeware Icon]
 * [Pulse](https://www.pulseticker.app/) - Native menu bar market tracker for stocks, cryptocurrencies, indices, ETFs, and portfolio P\&L. [![Open-Source Software][OSS Icon]](https://github.com/fatwang2/Pulse) ⭐ 125 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-16 ![Freeware][Freeware Icon]
-* [Holeberry](https://github.com/pedrovieira/Holeberry) ⭐ 110 | 🐛 5 | 🌐 Swift | 📅 2026-11-24 - A native macOS menu bar app to monitor and control your Pi-hole instances. [![Open-Source Software][OSS Icon]](https://github.com/pedrovieira/Holeberry) ⭐ 110 | 🐛 5 | 🌐 Swift | 📅 2026-11-24 ![Freeware][Freeware Icon]
+* [Holeberry](https://github.com/pedrovieira/Holeberry) ⭐ 110 | 🐛 6 | 🌐 Swift | 📅 2026-11-25 - A native macOS menu bar app to monitor and control your Pi-hole instances. [![Open-Source Software][OSS Icon]](https://github.com/pedrovieira/Holeberry) ⭐ 110 | 🐛 6 | 🌐 Swift | 📅 2026-11-25 ![Freeware][Freeware Icon]
 * [ClipboardCleaner](https://github.com/Zuehlke/Clipboard_Cleaner) ⭐ 18 | 🐛 0 | 🌐 C# | 📅 2018-12-18 - Automatically removes text formatting from the clipboard. [![Open-Source Software][OSS Icon]](https://github.com/Zuehlke/Clipboard_Cleaner) ⭐ 18 | 🐛 0 | 🌐 C# | 📅 2018-12-18 ![Freeware][Freeware Icon]
 * [1Password](https://1password.com) - Password Manager and Secure Wallet.
 * [AppCleaner](http://freemacsoft.net/appcleaner/) - Uninstall your apps easily. ![Freeware][Freeware Icon]
@@ -345,9 +345,9 @@
 
 ### Video
 
-* [IINA](https://lhc70000.github.io/iina/) - Media player with a minimalist design. [![Open-Source Software][OSS Icon]](https://github.com/lhc70000/iina) ⭐ 47,259 | 🐛 1,994 | 🌐 Swift | 📅 2026-11-22 ![Freeware][Freeware Icon]
-* [mpv](https://mpv.io/) - Media player. [![Open-Source Software][OSS Icon]](https://github.com/mpv-player/mpv) ⭐ 38,276 | 🐛 1,192 | 🌐 C | 📅 2026-11-23
-* [HandBrake](https://handbrake.fr/) - High performance video encoding and conversion tools with a nice GUI. [![Open-Source Software][OSS Icon]](https://github.com/HandBrake/HandBrake) ⭐ 25,113 | 🐛 297 | 🌐 C | 📅 2026-11-22
+* [IINA](https://lhc70000.github.io/iina/) - Media player with a minimalist design. [![Open-Source Software][OSS Icon]](https://github.com/lhc70000/iina) ⭐ 47,278 | 🐛 2,000 | 🌐 Swift | 📅 2026-11-24 ![Freeware][Freeware Icon]
+* [mpv](https://mpv.io/) - Media player. [![Open-Source Software][OSS Icon]](https://github.com/mpv-player/mpv) ⭐ 38,294 | 🐛 1,195 | 🌐 C | 📅 2026-11-24
+* [HandBrake](https://handbrake.fr/) - High performance video encoding and conversion tools with a nice GUI. [![Open-Source Software][OSS Icon]](https://github.com/HandBrake/HandBrake) ⭐ 25,127 | 🐛 298 | 🌐 C | 📅 2026-11-25
 * [Subtitlr](http://lucija.frkovic.me/Subtitlr/) - Drag and drop subititle download utility. [![Open-Source Software][OSS Icon]](https://github.com/spilja/Subtitlr/tree/master) ⭐ 88 | 🐛 1 | 🌐 Swift | 📅 2020-03-05
 * [Mac Classic Player](https://mcp.kkweb.io/) - Media player driven by the keyboard, in the spirit of Media Player Classic. [![Open-Source Software][OSS Icon]](https://github.com/piro0919/mac-classic-player) ⭐ 57 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-22 ![Freeware][Freeware Icon]
 * [ScreenFlow](http://www.telestream.net/screenflow/) - Screencasting and video editing software.
@@ -355,11 +355,11 @@
 
 ### Window Management
 
-* [Rectangle](https://rectangleapp.com/) - Easily organize windows without using a mouse. [![Open-Source Software][OSS Icon]](https://github.com/rxhanson/Rectangle) ⭐ 30,325 | 🐛 24 | 🌐 Swift | 📅 2026-11-20 ![Freeware][Freeware Icon]
-* [yabai](https://github.com/koekeishiya/yabai) ⭐ 29,861 | 🐛 276 | 🌐 C | 📅 2026-11-24 - Tiling window manager with focus follows mouse. [![Open-Source Software][OSS Icon]](https://github.com/koekeishiya/yabai) ⭐ 29,861 | 🐛 276 | 🌐 C | 📅 2026-11-24 ![Freeware][Freeware Icon]
-* [Hammerspoon](http://www.hammerspoon.org/) - Extremely powerful scripting engine for macOS. [![Open-Source Software][OSS Icon]](https://github.com/Hammerspoon/hammerspoon) ⭐ 16,484 | 🐛 709 | 🌐 Objective-C | 📅 2026-11-22 ![Freeware][Freeware Icon]
-* [Amethyst](http://ianyh.com/amethyst/) - Window manager (automatically keep windows sized in grids). [![Open-Source Software][OSS Icon]](https://github.com/ianyh/Amethyst) ⭐ 16,339 | 🐛 275 | 🌐 Swift | 📅 2026-11-22 ![Freeware][Freeware Icon]
-* [Phoenix](https://github.com/kasper/phoenix) ⭐ 4,541 | 🐛 48 | 🌐 Objective-C | 📅 2025-08-31 - A lightweight window and app manager scriptable with JavaScript. [![Open-Source Software][OSS Icon]](https://github.com/Hammerspoon/hammerspoon) ⭐ 16,484 | 🐛 709 | 🌐 Objective-C | 📅 2026-11-22 ![Freeware][Freeware Icon]
+* [Rectangle](https://rectangleapp.com/) - Easily organize windows without using a mouse. [![Open-Source Software][OSS Icon]](https://github.com/rxhanson/Rectangle) ⭐ 30,329 | 🐛 24 | 🌐 Swift | 📅 2026-11-20 ![Freeware][Freeware Icon]
+* [yabai](https://github.com/koekeishiya/yabai) ⭐ 29,860 | 🐛 276 | 🌐 C | 📅 2026-11-24 - Tiling window manager with focus follows mouse. [![Open-Source Software][OSS Icon]](https://github.com/koekeishiya/yabai) ⭐ 29,860 | 🐛 276 | 🌐 C | 📅 2026-11-24 ![Freeware][Freeware Icon]
+* [Hammerspoon](http://www.hammerspoon.org/) - Extremely powerful scripting engine for macOS. [![Open-Source Software][OSS Icon]](https://github.com/Hammerspoon/hammerspoon) ⭐ 16,487 | 🐛 709 | 🌐 Objective-C | 📅 2026-11-22 ![Freeware][Freeware Icon]
+* [Amethyst](http://ianyh.com/amethyst/) - Window manager (automatically keep windows sized in grids). [![Open-Source Software][OSS Icon]](https://github.com/ianyh/Amethyst) ⭐ 16,340 | 🐛 276 | 🌐 Swift | 📅 2026-11-22 ![Freeware][Freeware Icon]
+* [Phoenix](https://github.com/kasper/phoenix) ⭐ 4,541 | 🐛 48 | 🌐 Objective-C | 📅 2025-08-31 - A lightweight window and app manager scriptable with JavaScript. [![Open-Source Software][OSS Icon]](https://github.com/Hammerspoon/hammerspoon) ⭐ 16,487 | 🐛 709 | 🌐 Objective-C | 📅 2026-11-22 ![Freeware][Freeware Icon]
 * [Divvy Window Manager](http://mizage.com/divvy/) - Window management for tiling your windows.
 * [Hummingbird](https://hummingbirdapp.site/) - Easily move and resize windows without mouse clicks, from anywhere within a window.
 * [Moom](https://manytricks.com/moom/) - Move and zoom windows, super light weight and customizable.
@@ -369,10 +369,10 @@
 
 ### Others
 
-* [Aerial](https://github.com/JohnCoates/Aerial) ⭐ 21,308 | 🐛 17 | 🌐 Swift | 📅 2026-05-16 - Apple TV Aerial Screensaver for Mac. [![Open-Source Software][OSS Icon]](https://github.com/JohnCoates/Aerial) ⭐ 21,308 | 🐛 17 | 🌐 Swift | 📅 2026-05-16 ![Freeware][Freeware Icon]
+* [Aerial](https://github.com/JohnCoates/Aerial) ⭐ 21,307 | 🐛 17 | 🌐 Swift | 📅 2026-05-16 - Apple TV Aerial Screensaver for Mac. [![Open-Source Software][OSS Icon]](https://github.com/JohnCoates/Aerial) ⭐ 21,307 | 🐛 17 | 🌐 Swift | 📅 2026-05-16 ![Freeware][Freeware Icon]
 * [Sonora](https://github.com/sonoramac/Sonora) ⭐ 973 | 🐛 57 | 🌐 Objective-C | 📅 2015-05-13 -  A minimal, beautifully designed music player. [![Open-Source Software][OSS Icon]](https://github.com/sonoramac/Sonora) ⭐ 973 | 🐛 57 | 🌐 Objective-C | 📅 2015-05-13 ![Freeware][Freeware Icon]
 * [Juice](https://github.com/brianmichel/Juice) ⭐ 770 | 🐛 8 | 🌐 Swift | 📅 2024-03-30 - Make your battery information a bit more interesting. [![Open-Source Software][OSS Icon]](https://github.com/brianmichel/Juice) ⭐ 770 | 🐛 8 | 🌐 Swift | 📅 2024-03-30 ![Freeware][Freeware Icon]
-* [Clocker](https://itunes.apple.com/us/app/clocker-menubar-world-clock/id1056643111?ls=1\&mt=12) - Check time in multiple timezones from your Mac menubar. [![Open-Source Software][OSS Icon]](https://github.com/Abhishaker17/Clocker) ⭐ 631 | 🐛 3 | 🌐 Swift | 📅 2026-07-28 ![Freeware][Freeware Icon]
+* [Clocker](https://itunes.apple.com/us/app/clocker-menubar-world-clock/id1056643111?ls=1\&mt=12) - Check time in multiple timezones from your Mac menubar. [![Open-Source Software][OSS Icon]](https://github.com/Abhishaker17/Clocker) ⭐ 632 | 🐛 4 | 🌐 Swift | 📅 2026-07-28 ![Freeware][Freeware Icon]
 * [Catch](http://www.giorgiocalderolla.com/index.html#catch) - The easiest way to use ShowRSS. [![Open-Source Software][OSS Icon]](https://github.com/mipstian/catch/) ⭐ 437 | 🐛 14 | 🌐 Swift | 📅 2023-06-09 ![Freeware][Freeware Icon]
 * [Spillo](https://bananafishsoftware.com/products/spillo/) - Powerful, beautiful and fast Pinboard client.
 * [Transmit](https://panic.com/transmit/) - A FTP client.
@@ -383,13 +383,13 @@
 * [mas](https://github.com/mas-cli/mas) ⭐ 12,440 | 🐛 88 | 🌐 Swift | 📅 2026-11-24 - A CLI for the Mac App Store. [![Open-Source Software][OSS Icon]](https://github.com/mas-cli/mas) ⭐ 12,440 | 🐛 88 | 🌐 Swift | 📅 2026-11-24 ![Freeware][Freeware Icon]
 * [m-cli](https://github.com/rgcr/m-cli) ⭐ 9,922 | 🐛 14 | 🌐 Shell | 📅 2026-06-02 -  Swiss Army Knife for macOS.
 * [Mac-CLI](https://github.com/guarinogabriel/Mac-CLI) ⭐ 9,138 | 🐛 0 | 🌐 Shell | 📅 2026-02-28 -  macOS command line tools for developers.
-* [CleanMyMac CLI](https://github.com/MacPaw/cleanmymac-cli) ⭐ 1,064 | 🐛 7 | 📅 2026-08-26 - Clean Xcode, Docker, Homebrew, and developer caches, analyze storage, and reclaim disk space from the terminal.
-* [Mocker](https://github.com/us/mocker) ⭐ 372 | 🐛 0 | 🌐 Swift | 📅 2026-10-28 - Docker-compatible container CLI for macOS, built on Apple's Containerization framework. [![Open-Source Software][OSS Icon]](https://github.com/us/mocker) ⭐ 372 | 🐛 0 | 🌐 Swift | 📅 2026-10-28 ![Freeware][Freeware Icon]
+* [CleanMyMac CLI](https://github.com/MacPaw/cleanmymac-cli) ⭐ 1,065 | 🐛 7 | 📅 2026-08-26 - Clean Xcode, Docker, Homebrew, and developer caches, analyze storage, and reclaim disk space from the terminal.
+* [Mocker](https://github.com/us/mocker) ⭐ 371 | 🐛 0 | 🌐 Swift | 📅 2026-10-28 - Docker-compatible container CLI for macOS, built on Apple's Containerization framework. [![Open-Source Software][OSS Icon]](https://github.com/us/mocker) ⭐ 371 | 🐛 0 | 🌐 Swift | 📅 2026-10-28 ![Freeware][Freeware Icon]
 * [quokka](https://github.com/dutradotdev/quokka) ⭐ 112 | 🐛 2 | 🌐 Rust | 📅 2026-07-27 - Inspect and clean a USB-connected iPhone from the terminal. No jailbreak required. [![Open-Source Software][OSS Icon]](https://github.com/dutradotdev/quokka) ⭐ 112 | 🐛 2 | 🌐 Rust | 📅 2026-07-27 ![Freeware][Freeware Icon]
 
 ## macOS Utilities
 
-* [Glances](https://github.com/nicolargo/glances) ⭐ 34,008 | 🐛 113 | 🌐 Python | 📅 2026-11-23 - System monitoring tool that runs in terminal. [![Open-Source Software][OSS Icon]](https://github.com/nicolargo/glances) ⭐ 34,008 | 🐛 113 | 🌐 Python | 📅 2026-11-23 ![Freeware][Freeware Icon]
+* [Glances](https://github.com/nicolargo/glances) ⭐ 34,013 | 🐛 113 | 🌐 Python | 📅 2026-11-24 - System monitoring tool that runs in terminal. [![Open-Source Software][OSS Icon]](https://github.com/nicolargo/glances) ⭐ 34,013 | 🐛 113 | 🌐 Python | 📅 2026-11-24 ![Freeware][Freeware Icon]
 * [EnvPane](https://github.com/hschmidt/EnvPane) ⭐ 840 | 🐛 13 | 🌐 Objective-C | 📅 2025-02-21 - An preference pane for environment variables. [![Open-Source Software][OSS Icon]](https://github.com/hschmidt/EnvPane) ⭐ 840 | 🐛 13 | 🌐 Objective-C | 📅 2025-02-21 ![Freeware][Freeware Icon]
 * [napwatch](https://github.com/Tuguberk/napwatch) ⭐ 75 | 🐛 0 | 🌐 Rust | 📅 2026-07-19 - A terminal UI for diagnosing and controlling macOS power/battery behavior: dark wakes, Power Nap, and live drain rate. [![Open-Source Software][OSS Icon]](https://github.com/Tuguberk/napwatch) ⭐ 75 | 🐛 0 | 🌐 Rust | 📅 2026-07-19 ![Freeware][Freeware Icon]
 * [Bluetooth Debug Menu](http://www.macobserver.com/tmo/article/os-x-bluetooth-menu-reset-devices) - Factory reset devices and more.
@@ -448,18 +448,18 @@ Ansible playbook to configure a development and desktop environment from a clean
 
 ## Security
 
-* [OS-X-Security-and-Privacy-Guide](https://github.com/drduh/OS-X-Security-and-Privacy-Guide) ⭐ 22,614 | 🐛 5 | 🌐 Shell | 📅 2026-11-20 [![Open-Source Software][OSS Icon]](https://github.com/drduh/OS-X-Security-and-Privacy-Guide) ⭐ 22,614 | 🐛 5 | 🌐 Shell | 📅 2026-11-20
+* [OS-X-Security-and-Privacy-Guide](https://github.com/drduh/OS-X-Security-and-Privacy-Guide) ⭐ 22,615 | 🐛 5 | 🌐 Shell | 📅 2026-11-20 [![Open-Source Software][OSS Icon]](https://github.com/drduh/OS-X-Security-and-Privacy-Guide) ⭐ 22,615 | 🐛 5 | 🌐 Shell | 📅 2026-11-20
 * [santa](https://github.com/google/santa) ⚠️ Archived - A binary whitelisting/blacklisting system. [![Open-Source Software][OSS Icon]](https://github.com/google/santa) ⚠️ Archived ![Freeware][Freeware Icon]
 * [Tunnelblick](https://tunnelblick.net) - Easy to use OpenVPN client and GUI. [![Open-Source Software][OSS Icon]](https://github.com/Tunnelblick/Tunnelblick) ⭐ 3,308 | 🐛 63 | 🌐 Objective-C | 📅 2026-11-07 ![Freeware][Freeware Icon]
 * [OSXCollector](https://github.com/Yelp/osxcollector) ⚠️ Archived - Forensic evidence collection & analysis toolkit. [![Open-Source Software][OSS Icon]](https://github.com/Yelp/osxcollector) ⚠️ Archived ![Freeware][Freeware Icon]
 * [LinkLiar](https://github.com/halo/LinkLiar) ⭐ 1,493 | 🐛 0 | 🌐 Swift | 📅 2025-08-05 - Menu application written in Swift to help you spoof the MAC addresses of your Wi-Fi and Ethernet interfaces. [![Open-Source Software][OSS Icon]](https://github.com/halo/LinkLiar) ⭐ 1,493 | 🐛 0 | 🌐 Swift | 📅 2025-08-05 ![Freeware][Freeware Icon]
 * [MIDAS](https://github.com/etsy/MIDAS) ⚠️ Archived - Intrusion Detection Analysis System. [![Open-Source Software][OSS Icon]](https://github.com/etsy/MIDAS) ⚠️ Archived
 * [ClashX](https://clashx.tech/) - A rule-based proxy client for macOS with a simple UI. [![Open-Source Software][OSS Icon]](https://github.com/ClashX-Pro/ClashX) ⭐ 818 | 🐛 11 | 🌐 Swift | 📅 2026-10-23 ![Freeware][Freeware Icon]
-* [Pareto Security](https://paretosecurity.app/) - A MenuBar app to automatically audit your Mac for basic security hygiene. [![Open-Source Software][OSS Icon]](https://github.com/paretoSecurity/pareto-mac/) ⭐ 468 | 🐛 6 | 🌐 Swift | 📅 2026-11-24
+* [Pareto Security](https://paretosecurity.app/) - A MenuBar app to automatically audit your Mac for basic security hygiene. [![Open-Source Software][OSS Icon]](https://github.com/paretoSecurity/pareto-mac/) ⭐ 469 | 🐛 5 | 🌐 Swift | 📅 2026-11-25
 * [macchanger by acrogenesis](https://acrogenesis.com/macchanger/) - Easily change your MAC Address [![Open-Source Software][OSS Icon]](https://github.com/acrogenesis/macchanger) ⭐ 382 | 🐛 1 | 🌐 Ruby | 📅 2026-01-19 ![Freeware][Freeware Icon]
 * [macchanger by shilch](https://github.com/shilch/macchanger/) ⭐ 281 | 🐛 2 | 🌐 Objective-C | 📅 2025-12-27 - Change / spoof MAC address (random, custom and restore). [![Open-Source Software][OSS Icon]](https://github.com/shilch/macchanger) ⭐ 281 | 🐛 2 | 🌐 Objective-C | 📅 2025-12-27
 * [Lockpaw](https://getlockpaw.com) - Locks the screen while letting background tasks, builds, and AI agents keep running. Native macOS menu bar app. [![Open-Source Software][OSS Icon]](https://github.com/sorkila/lockpaw) ⭐ 188 | 🐛 10 | 🌐 Swift | 📅 2026-11-12 ![Freeware][Freeware Icon]
-* [Raccoon](https://github.com/thousandflowers/Raccoon) ⭐ 131 | 🐛 2 | 🌐 Shell | 📅 2026-11-23 - CLI to audit Mac security, system info and manage an SSH fleet of Macs from one machine. [![Open-Source Software][OSS Icon]](https://github.com/thousandflowers/Raccoon) ⭐ 131 | 🐛 2 | 🌐 Shell | 📅 2026-11-23
+* [Raccoon](https://github.com/thousandflowers/Raccoon) ⭐ 131 | 🐛 2 | 🌐 Shell | 📅 2026-11-24 - CLI to audit Mac security, system info and manage an SSH fleet of Macs from one machine. [![Open-Source Software][OSS Icon]](https://github.com/thousandflowers/Raccoon) ⭐ 131 | 🐛 2 | 🌐 Shell | 📅 2026-11-24
 * [GPG Suite](https://gpgtools.org/) - Full GPG toolkit with easy to understand GUI applications and Mail.app plugin. ![Freeware][Freeware Icon]
 * [Shimo](https://www.shimovpn.com) - Fully-featured VPN client for Mac.
 * [SimpleumSafe](https://simpleum.com/) - Encrypt, organize and sync files with macOS or iOS.
@@ -502,7 +502,7 @@ Ansible playbook to configure a development and desktop environment from a clean
 
 Contributions are most welcome, please adhere to the [Contribution Guidelines](.github/contributing.md) and our [Code of Conduct](.github/CODE_OF_CONDUCT.md).
 
-Please consider checking out the [pull requests that need more votes](https://github.com/iCHAIT/awesome-macOS/pulls?q=is%3Apr+is%3Aopen+label%3A%22needs+endorsement%22) ⭐ 19,535 | 🐛 1 | 📅 2026-10-21 to be included.
+Please consider checking out the [pull requests that need more votes](https://github.com/iCHAIT/awesome-macOS/pulls?q=is%3Apr+is%3Aopen+label%3A%22needs+endorsement%22) ⭐ 19,538 | 🐛 1 | 📅 2026-10-21 to be included.
 
 **[⬆ back to top](#table-of-contents)**
 
@@ -520,4 +520,4 @@ This work is licensed under a [Creative Commons Attribution 4.0 International Li
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-24._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-25._
