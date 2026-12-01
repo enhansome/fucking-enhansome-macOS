@@ -18,10 +18,10 @@
                 "language": "C++",
                 "license": "GPL-2.0",
                 "last_commit": "2026-06-10T08:58:49Z",
-                "open_issues": 547,
+                "open_issues": 550,
                 "owner": "kyleneideck",
                 "repo": "BackgroundMusic",
-                "stars": 19413,
+                "stars": 19414,
                 "topics": [
                   "audio",
                   "audio-utility",
@@ -181,7 +181,7 @@
                 "open_issues": 369,
                 "owner": "git-up",
                 "repo": "GitUp",
-                "stars": 12176,
+                "stars": 12181,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:12:07.251Z"
@@ -202,7 +202,7 @@
                 "open_issues": 213,
                 "owner": "ImageOptim",
                 "repo": "ImageOptim",
-                "stars": 10051,
+                "stars": 10052,
                 "topics": [
                   "accelerator",
                   "gui",
@@ -257,7 +257,7 @@
                 "open_issues": 23,
                 "owner": "insidegui",
                 "repo": "WWDC",
-                "stars": 8746,
+                "stars": 8747,
                 "topics": [
                   "apple",
                   "developer-experience",
@@ -287,7 +287,7 @@
                 "open_issues": 239,
                 "owner": "XcodesOrg",
                 "repo": "XcodesApp",
-                "stars": 8661,
+                "stars": 8663,
                 "topics": [
                   "combine",
                   "hacktoberfest",
@@ -366,11 +366,11 @@
                 "id": 1117891044,
                 "language": "Swift",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-30T10:30:32Z",
-                "open_issues": 68,
+                "last_commit": "2026-12-01T18:46:36Z",
+                "open_issues": 59,
                 "owner": "TableProApp",
                 "repo": "TablePro",
-                "stars": 6566,
+                "stars": 6576,
                 "topics": [
                   "clickhouse",
                   "database",
@@ -450,11 +450,11 @@
                 "id": 510067764,
                 "language": "Swift",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T20:59:07Z",
-                "open_issues": 56,
+                "last_commit": "2026-11-30T19:48:00Z",
+                "open_issues": 54,
                 "owner": "buresdv",
                 "repo": "Cork",
-                "stars": 4739,
+                "stars": 4740,
                 "topics": [
                   "anti-ai",
                   "antiai",
@@ -489,7 +489,7 @@
                 "open_issues": 87,
                 "owner": "2ndalpha",
                 "repo": "gasmask",
-                "stars": 3871,
+                "stars": 3872,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:12:07.251Z"
@@ -628,7 +628,7 @@
                 "open_issues": 85,
                 "owner": "RockxyApp",
                 "repo": "Rockxy",
-                "stars": 1529,
+                "stars": 1530,
                 "topics": [
                   "ai",
                   "api-debugging",
@@ -946,7 +946,7 @@
                 "open_issues": 23,
                 "owner": "textmate",
                 "repo": "textmate",
-                "stars": 14584,
+                "stars": 14585,
                 "topics": [
                   "c-plus-plus",
                   "cocoa",
@@ -970,8 +970,8 @@
                 "id": 9243402,
                 "language": "Swift",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T13:01:26Z",
-                "open_issues": 11,
+                "last_commit": "2026-12-01T14:33:51Z",
+                "open_issues": 12,
                 "owner": "coteditor",
                 "repo": "CotEditor",
                 "stars": 8732,
@@ -1025,7 +1025,7 @@
                 "id": 17300388,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-10-10T11:11:03Z",
+                "last_commit": "2026-12-01T18:47:32Z",
                 "open_issues": 312,
                 "owner": "qvacua",
                 "repo": "vimr",
@@ -1057,10 +1057,10 @@
                 "language": "Swift",
                 "license": "MIT",
                 "last_commit": "2026-11-30T11:07:21Z",
-                "open_issues": 22,
+                "open_issues": 23,
                 "owner": "nickustinov",
                 "repo": "itsypad-macos",
-                "stars": 450,
+                "stars": 451,
                 "topics": [
                   "clipboard-manager",
                   "macos",
@@ -1120,10 +1120,10 @@
                 "language": "Swift",
                 "license": null,
                 "last_commit": "2025-10-22T21:39:10Z",
-                "open_issues": 435,
+                "open_issues": 436,
                 "owner": "OpenEmu",
                 "repo": "OpenEmu",
-                "stars": 17888,
+                "stars": 17891,
                 "topics": [
                   "emulation",
                   "emulator",
@@ -1148,10 +1148,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T19:58:56Z",
-                "open_issues": 500,
+                "open_issues": 504,
                 "owner": "dolphin-emu",
                 "repo": "dolphin",
-                "stars": 15917,
+                "stars": 15923,
                 "topics": [
                   "cpp",
                   "emulation",
@@ -1199,7 +1199,7 @@
                 "open_issues": 54,
                 "owner": "alinebee",
                 "repo": "Boxer",
-                "stars": 793,
+                "stars": 794,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:12:07.251Z"
@@ -1275,7 +1275,7 @@
                 "open_issues": 22,
                 "owner": "dsward2",
                 "repo": "macSVG",
-                "stars": 1298,
+                "stars": 1299,
                 "topics": [
                   "animation",
                   "arkansas",
@@ -1346,10 +1346,10 @@
                 "language": "Swift",
                 "license": "MIT",
                 "last_commit": "2026-11-29T15:58:47Z",
-                "open_issues": 618,
+                "open_issues": 620,
                 "owner": "Ranchero-Software",
                 "repo": "NetNewsWire",
-                "stars": 10589,
+                "stars": 10591,
                 "topics": [
                   "feed-reader",
                   "ios",
@@ -1429,10 +1429,10 @@
                 "language": "TypeScript",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-29T09:03:54Z",
-                "open_issues": 97,
+                "open_issues": 99,
                 "owner": "codexu",
                 "repo": "note-gen",
-                "stars": 13084,
+                "stars": 13083,
                 "topics": [
                   "agent",
                   "ai-notes",
@@ -1470,7 +1470,7 @@
                 "open_issues": 148,
                 "owner": "leits",
                 "repo": "MeetingBar",
-                "stars": 5424,
+                "stars": 5423,
                 "topics": [
                   "apple",
                   "calendar",
@@ -1503,7 +1503,7 @@
                 "open_issues": 310,
                 "owner": "SelfControlApp",
                 "repo": "selfcontrol",
-                "stars": 4434,
+                "stars": 4435,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:12:07.251Z"
@@ -1524,7 +1524,7 @@
                 "open_issues": 71,
                 "owner": "sfsam",
                 "repo": "Itsycal",
-                "stars": 4066,
+                "stars": 4067,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:12:07.251Z"
@@ -1566,7 +1566,7 @@
                 "open_issues": 85,
                 "owner": "quicksilver",
                 "repo": "Quicksilver",
-                "stars": 2946,
+                "stars": 2947,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:12:07.251Z"
@@ -1631,8 +1631,8 @@
                 "id": 119609777,
                 "language": "Swift",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T22:09:12Z",
-                "open_issues": 6,
+                "last_commit": "2026-12-01T18:55:17Z",
+                "open_issues": 7,
                 "owner": "PDF-Archiver",
                 "repo": "PDF-Archiver",
                 "stars": 345,
@@ -1701,8 +1701,8 @@
                 "id": 1169355653,
                 "language": "Swift",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T03:21:43Z",
-                "open_issues": 20,
+                "last_commit": "2026-12-01T00:43:21Z",
+                "open_issues": 19,
                 "owner": "mobrava",
                 "repo": "Clipbara",
                 "stars": 268,
@@ -1738,7 +1738,7 @@
                 "id": 1170906623,
                 "language": "Swift",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T11:14:52Z",
+                "last_commit": "2026-11-30T12:39:11Z",
                 "open_issues": 3,
                 "owner": "hcmhcs",
                 "repo": "screenTranslate",
@@ -1775,11 +1775,11 @@
                 "id": 35129809,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T01:59:54Z",
-                "open_issues": 925,
+                "last_commit": "2026-12-01T02:28:55Z",
+                "open_issues": 930,
                 "owner": "transmission",
                 "repo": "transmission",
-                "stars": 15490,
+                "stars": 15498,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:12:07.251Z"
@@ -1830,11 +1830,11 @@
                 "id": 1580036,
                 "language": "Swift",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-30T08:29:03Z",
-                "open_issues": 77,
+                "last_commit": "2026-12-01T08:29:04Z",
+                "open_issues": 73,
                 "owner": "gnachman",
                 "repo": "iTerm2",
-                "stars": 18346,
+                "stars": 18351,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:12:07.251Z"
@@ -1859,10 +1859,10 @@
                 "language": "Swift",
                 "license": "MIT",
                 "last_commit": "2026-10-14T15:14:19Z",
-                "open_issues": 40,
+                "open_issues": 42,
                 "owner": "MonitorControl",
                 "repo": "MonitorControl",
-                "stars": 34902,
+                "stars": 34910,
                 "topics": [
                   "apple",
                   "brightness",
@@ -1931,7 +1931,7 @@
                 "open_issues": 291,
                 "owner": "lra",
                 "repo": "mackup",
-                "stars": 15360,
+                "stars": 15361,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:12:07.251Z"
@@ -1948,11 +1948,11 @@
                 "id": 837073921,
                 "language": "Swift",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T03:22:43Z",
-                "open_issues": 448,
+                "last_commit": "2026-12-01T03:26:57Z",
+                "open_issues": 449,
                 "owner": "TheBoredTeam",
                 "repo": "boring.notch",
-                "stars": 11508,
+                "stars": 11521,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:12:07.251Z"
@@ -2028,11 +2028,11 @@
                 "id": 1204908370,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-11-30T04:46:23Z",
+                "last_commit": "2026-12-01T04:51:45Z",
                 "open_issues": 5,
                 "owner": "momenbasel",
                 "repo": "PureMac",
-                "stars": 8029,
+                "stars": 8040,
                 "topics": [
                   "cache-cleaner",
                   "cleanmymac",
@@ -2073,7 +2073,7 @@
                 "open_issues": 37,
                 "owner": "newmarcel",
                 "repo": "KeepingYouAwake",
-                "stars": 7071,
+                "stars": 7076,
                 "topics": [
                   "caffeine",
                   "macos",
@@ -2130,7 +2130,7 @@
                 "open_issues": 16,
                 "owner": "tonsky",
                 "repo": "AnyBar",
-                "stars": 6037,
+                "stars": 6036,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:12:07.251Z"
@@ -2169,10 +2169,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-23T22:23:26Z",
-                "open_issues": 58,
+                "open_issues": 59,
                 "owner": "johnste",
                 "repo": "finicky",
-                "stars": 5321,
+                "stars": 5324,
                 "topics": [
                   "browser",
                   "go",
@@ -2202,7 +2202,7 @@
                 "open_issues": 173,
                 "owner": "felixhageloh",
                 "repo": "uebersicht",
-                "stars": 5029,
+                "stars": 5030,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:12:07.251Z"
@@ -2223,7 +2223,7 @@
                 "open_issues": 57,
                 "owner": "avibrazil",
                 "repo": "RDM",
-                "stars": 4217,
+                "stars": 4216,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:12:07.251Z"
@@ -2244,7 +2244,7 @@
                 "open_issues": 62,
                 "owner": "Sikarugir-App",
                 "repo": "Sikarugir",
-                "stars": 4161,
+                "stars": 4169,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:12:07.251Z"
@@ -2286,7 +2286,7 @@
                 "open_issues": 110,
                 "owner": "yujitach",
                 "repo": "MenuMeters",
-                "stars": 3092,
+                "stars": 3093,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:12:07.251Z"
@@ -2328,7 +2328,7 @@
                 "open_issues": 19,
                 "owner": "rlxone",
                 "repo": "Equinox",
-                "stars": 2179,
+                "stars": 2184,
                 "topics": [
                   "app",
                   "appkit",
@@ -2417,11 +2417,11 @@
                 "id": 694254191,
                 "language": "Swift",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T09:44:03Z",
-                "open_issues": 84,
+                "last_commit": "2026-12-01T14:18:39Z",
+                "open_issues": 80,
                 "owner": "sarensw",
                 "repo": "MacPacker",
-                "stars": 1638,
+                "stars": 1644,
                 "topics": [
                   "7z",
                   "7zip",
@@ -2623,11 +2623,11 @@
                 "id": 1138336035,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-11-18T11:30:06Z",
-                "open_issues": 22,
+                "last_commit": "2026-12-01T18:52:48Z",
+                "open_issues": 24,
                 "owner": "nickustinov",
                 "repo": "itsyhome-macos",
-                "stars": 1022,
+                "stars": 1023,
                 "topics": [
                   "home-assistant",
                   "homekit",
@@ -2683,7 +2683,7 @@
                 "open_issues": 36,
                 "owner": "thsnkhn",
                 "repo": "harbor",
-                "stars": 731,
+                "stars": 739,
                 "topics": [
                   "aria2c",
                   "download-manager",
@@ -2714,7 +2714,7 @@
                 "open_issues": 8,
                 "owner": "nickustinov",
                 "repo": "itsytv-macos",
-                "stars": 671,
+                "stars": 670,
                 "topics": [
                   "apple-tv",
                   "macos",
@@ -2861,7 +2861,7 @@
                 "open_issues": 14,
                 "owner": "Aboudjem",
                 "repo": "Sleepless",
-                "stars": 136,
+                "stars": 137,
                 "topics": [
                   "amphetamine-alternative",
                   "appkit",
@@ -2895,7 +2895,7 @@
                 "id": 1293304839,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T13:46:12Z",
+                "last_commit": "2026-11-30T17:41:37Z",
                 "open_issues": 0,
                 "owner": "fatwang2",
                 "repo": "Pulse",
@@ -2926,7 +2926,7 @@
                 "id": 1265408951,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-11-29T20:04:14Z",
+                "last_commit": "2026-12-01T11:41:28Z",
                 "open_issues": 4,
                 "owner": "pedrovieira",
                 "repo": "Holeberry",
@@ -2988,11 +2988,11 @@
                 "id": 76838017,
                 "language": "Swift",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T04:34:05Z",
-                "open_issues": 2031,
+                "last_commit": "2026-12-01T01:45:37Z",
+                "open_issues": 2030,
                 "owner": "iina",
                 "repo": "iina",
-                "stars": 47378,
+                "stars": 47395,
                 "topics": [
                   "hacktoberfest",
                   "macos",
@@ -3017,10 +3017,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T11:58:55Z",
-                "open_issues": 1206,
+                "open_issues": 1209,
                 "owner": "mpv-player",
                 "repo": "mpv",
-                "stars": 38367,
+                "stars": 38393,
                 "topics": [
                   "audio",
                   "c",
@@ -3045,11 +3045,11 @@
                 "id": 41215835,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T12:49:14Z",
-                "open_issues": 300,
+                "last_commit": "2026-12-01T08:11:05Z",
+                "open_issues": 298,
                 "owner": "HandBrake",
                 "repo": "HandBrake",
-                "stars": 25184,
+                "stars": 25198,
                 "topics": [
                   "gplv2",
                   "multi-platform",
@@ -3127,10 +3127,10 @@
                 "language": "Swift",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T21:30:12Z",
-                "open_issues": 26,
+                "open_issues": 27,
                 "owner": "rxhanson",
                 "repo": "Rectangle",
-                "stars": 30369,
+                "stars": 30378,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:12:07.251Z"
@@ -3151,7 +3151,7 @@
                 "open_issues": 276,
                 "owner": "asmvik",
                 "repo": "yabai",
-                "stars": 29877,
+                "stars": 29879,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:12:07.251Z"
@@ -3172,7 +3172,7 @@
                 "open_issues": 709,
                 "owner": "Hammerspoon",
                 "repo": "hammerspoon",
-                "stars": 16506,
+                "stars": 16510,
                 "topics": [
                   "automation",
                   "hammerspoon",
@@ -3202,7 +3202,7 @@
                 "open_issues": 276,
                 "owner": "ianyh",
                 "repo": "Amethyst",
-                "stars": 16349,
+                "stars": 16352,
                 "topics": [
                   "mac",
                   "macos",
@@ -3256,7 +3256,7 @@
                 "open_issues": 17,
                 "owner": "JohnCoates",
                 "repo": "Aerial",
-                "stars": 21322,
+                "stars": 21326,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:12:07.251Z"
@@ -3390,7 +3390,7 @@
             "open_issues": 0,
             "owner": "herrbischoff",
             "repo": "awesome-macos-command-line",
-            "stars": 31146,
+            "stars": 31148,
             "topics": [
               "awesome",
               "awesome-list",
@@ -3415,11 +3415,11 @@
             "id": 40092232,
             "language": "Swift",
             "license": "MIT",
-            "last_commit": "2026-11-24T00:56:02Z",
-            "open_issues": 88,
+            "last_commit": "2026-11-30T12:45:15Z",
+            "open_issues": 92,
             "owner": "mas-cli",
             "repo": "mas",
-            "stars": 12445,
+            "stars": 12446,
             "topics": [
               "app-store",
               "homebrew",
@@ -3602,11 +3602,11 @@
             "id": 2909429,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T10:11:30Z",
-            "open_issues": 104,
+            "last_commit": "2026-11-30T16:55:27Z",
+            "open_issues": 107,
             "owner": "nicolargo",
             "repo": "glances",
-            "stars": 34027,
+            "stars": 34034,
             "topics": [
               "monitoring",
               "multi-platform",
@@ -3657,7 +3657,7 @@
             "open_issues": 0,
             "owner": "Tuguberk",
             "repo": "napwatch",
-            "stars": 75,
+            "stars": 76,
             "topics": []
           },
           "first_seen": "2026-08-28T14:12:07.251Z"
@@ -3747,7 +3747,7 @@
                 "open_issues": 10,
                 "owner": "nicolashery",
                 "repo": "mac-dev-setup",
-                "stars": 5761,
+                "stars": 5760,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:12:07.251Z"
@@ -3771,7 +3771,7 @@
                 "id": 15362558,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-26T14:41:06Z",
+                "last_commit": "2026-12-01T16:42:03Z",
                 "open_issues": 0,
                 "owner": "mpereira",
                 "repo": "macbook-playbook",
@@ -3814,7 +3814,7 @@
             "open_issues": 6,
             "owner": "drduh",
             "repo": "macOS-Security-and-Privacy-Guide",
-            "stars": 22622,
+            "stars": 22623,
             "topics": [
               "apple",
               "checklist",
@@ -3883,7 +3883,7 @@
             "open_issues": 63,
             "owner": "Tunnelblick",
             "repo": "Tunnelblick",
-            "stars": 3311,
+            "stars": 3312,
             "topics": []
           },
           "first_seen": "2026-08-28T14:12:07.251Z"
@@ -3925,7 +3925,7 @@
             "open_issues": 0,
             "owner": "halo",
             "repo": "LinkLiar",
-            "stars": 1493,
+            "stars": 1495,
             "topics": [
               "daemon",
               "ethernet",
@@ -4005,8 +4005,8 @@
             "id": 385891121,
             "language": "Swift",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T09:08:21Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-01T09:03:34Z",
+            "open_issues": 4,
             "owner": "ParetoSecurity",
             "repo": "pareto-mac",
             "stars": 469,
@@ -4121,7 +4121,7 @@
             "id": 1222452390,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-29T13:28:21Z",
+            "last_commit": "2026-11-30T15:36:01Z",
             "open_issues": 2,
             "owner": "thousandflowers",
             "repo": "Raccoon",
@@ -4147,7 +4147,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T11:19:45.307Z",
+    "last_updated": "2026-12-01T18:56:26.370Z",
     "original_repository_info": {
       "archived": false,
       "description": " A curated list of awesome applications, softwares, tools and shiny things for macOS. With up-to-date repository stars⭐ and forks🍴",
